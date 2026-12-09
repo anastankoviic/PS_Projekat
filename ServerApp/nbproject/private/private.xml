@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/server/ProcessClientRequests.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/forme/FrmServer.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/sluzbenik/LoginSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/repository/db/DBBroker.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/AbstractSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/config/dbconfig.properties</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/forme/FrmKonfiguracija.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/repository/impl/Repository.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/konfiguracija/Konfiguracija.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/sluzbenik/LogoutSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/server/Server.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/mesto/MestoSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/logic/Controller.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/klijent/UcitajKlijenteSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/rs/RadnaSmenaSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/rs/KreirajRadnuSmenuSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/klijent/KreirajKlijentaSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/klijent/NadjiKlijentaSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/proizvodi/UcitajProizvodeSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/posiljka/KreirajPosiljkuSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/posiljka/PretraziPosiljkeSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/sluzbenik/UcitajSluzbenikeSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/posiljka/UcitajPosiljkuSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/posiljka/UcitajStavkeSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/klijent/PronadjiKijenteSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/klijent/IzmeniKlijentaSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/posiljka/IzmeniPosiljkuSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/klijent/ObrisiKlijentaSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/sluzbenik/KreirajSluzbenikaSO.java</file>
+            <file>file:/Users/anastankovic/PS_PROJEKAT/ServerApp/src/so/sluzbenik/NadjiSluzbenikaSO.java</file>
+        </group>
+    </open-files>
+</project-private>

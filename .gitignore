@@ -1,0 +1,23 @@
+# Kompajlirani Java fajlovi
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Build folderi (Maven, Gradle i Ant/NetBeans)
+target/
+build/
+dist/
+out/
+
+# NetBeans lokalna i privatna podešavanja
+nbproject/private/
+.nb-gradle/
+
+# macOS sistemski fajlovi
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
